@@ -21,7 +21,7 @@ To run this component locally, your system must meet the following software requ
 - Package manager: npm (installed automatically with Node.js)
 
 
-## 2. Installation and run demo
+## 2. Installation and running the demo
 
 You can test and run this component locally with the provided demo page as follows.
 
@@ -47,16 +47,14 @@ Launch the development server using Vite:
 Vite will provide a local network URL, typically http://localhost:5173. Open this address in any web browser to test the component.
 
 
-## 3. Integration guide (How to use it via GitHub)
+## 3. Installation guide
 
 Developers can install this component directly from this GitHub repository into their own web projects using npm.
-
-### Installation:
 
     npm install github:anitagorog/password-strength-meter-web-component
 
 
-## 4. Framework usage examples and attributes
+## 4. Usage examples and attributes
 
 ### Attribute configurations
 
@@ -125,7 +123,7 @@ The component manages its internal state and interface rendering through the fol
 | `hidePassword` | Boolean | `true` | Internal state. Controls the visibility of the password input. |
 | `metrics` | Object | `see description` | Internal state. Tracks password requirements checklist status: `hasLength`, `hasUpperAndLower`, `hasNumber`, `hasSpecialChar`. |
 
-### Internal validation logic and methods
+### Methods
 
 The component processes password evaluation internally through the following methods:
 
